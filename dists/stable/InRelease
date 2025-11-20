@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: aarch64
+Codename: stable
+Components: main
+Date: Thu, 20 Nov 2025 10:21:41 +0000
+Label: vkrm-termux-repo
+Origin: vkrm-termux-repo
+Suite: stable
+MD5Sum:
+ 33b7c552e452c52275155252d218bb3e              158 Release
+ 52fb0c25b2961615b0b9fbf0db74f833           200841 main/binary-aarch64/Packages
+ 34e3aa892f215e61ec36a85c83bd5894            71753 main/binary-aarch64/Packages.gz
+SHA1:
+ 0819dca97ea9777d2fe8960f8a6d89b8aee1f1ba              158 Release
+ 68c2ee93087ac627a978bd147959d8723f8e18c0           200841 main/binary-aarch64/Packages
+ 108fff1b9d773a61e8ba54557b3fa4e22b207ef4            71753 main/binary-aarch64/Packages.gz
+SHA256:
+ 4b7330ce4166fa03f8146be403e3cce285860e276d9e87e2c0eabed8992527a2              158 Release
+ 36afea702ec3f83d7b99fea878623e69930ba1182e043c00abfa2b7d623b9e1e           200841 main/binary-aarch64/Packages
+ ec202352433ee688e5b845a8476da3ac0cbbbc86afa5ebf372ec8f88c5aff398            71753 main/binary-aarch64/Packages.gz
+SHA512:
+ 8ba35b2a29503fe1391c6bbe1bc069eaea772f97821aa765b59b4381d401d78385c9999bf6f1ded0f8ae98b491ef019aa9bb26f9f53cc707ab4b63c771a0d428              158 Release
+ 2a95a15c3c3f4aea083ba35d559154473bbdccb0cd196a2ee44caa47efd1c497afd092d939100b80a00ffcb51dafdf5c73ceda9ca447dbe6873118b70f8fc2d5           200841 main/binary-aarch64/Packages
+ e9c1527f645bba753c34ded7dfdd37a7dbbb49ed3be5b74b0980ec5ba28da7a5ad4fdf46df84db8810503b0050d0a58dc0e05e0bf7fea066297bfb6717efc8eb            71753 main/binary-aarch64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEErVip08j0g3jDvsJDDsT57lLIzoFAmke67UACgkQDDsT57lL
+IzpKYA/+NJX9gEH5FGFq/zrBZx0ROTo9z/qpbMzLtVQ9vyerGmnqooXyqnQ/0oAE
+arS9zcTE2BsWN/Ig3rPCpV1EpDWWFsop0kLMgYsL12C2OCwGnrtZQQW82Q7nbFra
+TtMrMNVU49ZFKAtsL0hQp+Moc4hwxSEn0kT/Mp7Oi5scpU4KE6kzBZp6ibIvCyls
+CwxsCXW2sl+JAfQLod8saPUrCHY4sxWtWNMnUIiiPPjx9s8C1qDnRalLDHopY3r+
+XRzHJlXiyaDcgx1ox8a3+i1RvZS4saVpFXTYkSzrJa6uuJjc1nkLL6Fj2/ALHTEr
+Mq3QoQG4uuoP3t/IvMOcY5+qqg+jkpRPrEbN3Yr2onE0I6qVyvupF/5/5Q80CkGl
+m55toZ3gd3E833LO+97LFHRYDDsFbgzCFH+ihx8Vm8Wm0rDCVUOUzZtE+KxNzlvx
+eJJehYkSC8CWy9Jmy71dCfe3X+YB/91cxGYG4DRVpYzq8sgA4ENdTEwsgBWFxbl0
+2+Rd7UmJKWNU5dfvDlf4xl2b8HuvU4reCJ/2MQBztEF5iWEQyYTB58KdHA+hoZ1g
+qny80hLLn5f8pIaABmzMwrfKeGD0HWJ2QVKlO1ydHNun9zaCiIF/XbEtvO83U6rx
+yEtf1PbrMcyOGJ1rBovG6OfXd0Zu4Q8JLqsTkwDDeMk4DzGpr5U=
+=suwG
+-----END PGP SIGNATURE-----
